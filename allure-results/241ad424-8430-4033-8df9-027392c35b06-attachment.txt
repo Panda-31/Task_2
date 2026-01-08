@@ -1,0 +1,3 @@
+Запрос: POST https://stellarburgers.education-services.ru/api/auth/register
+Тело: {'email': 'onelson@example.net', 'password': '+50mNcxVic'}
+Ответ: {"success":false,"message":"Email, password and name are required fields"}

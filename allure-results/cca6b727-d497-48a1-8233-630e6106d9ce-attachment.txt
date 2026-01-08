@@ -1,0 +1,3 @@
+Запрос: PATCH https://stellarburgers.education-services.ru/api/auth/user
+Тело: {'email': 'updated_1767084805@test.com', 'name': 'Update User 1767084805'}
+Ответ: {"success":true,"user":{"email":"updated_1767084805@test.com","name":"Update User 1767084805"}}

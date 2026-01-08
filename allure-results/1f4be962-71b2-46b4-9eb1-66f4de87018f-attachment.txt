@@ -1,0 +1,3 @@
+Запрос: POST https://stellarburgers.education-services.ru/api/auth/register
+Тело: {'email': 'lrowland@example.com', 'password': '#vR$8h%Wv4', 'name': 'Julia'}
+Ответ: {"success":true,"user":{"email":"lrowland@example.com","name":"Julia"},"accessToken":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5NTM4ZWYyOTg0MjcwMDAxYmUyOWE5MyIsImlhdCI6MTc2NzA4Mzc2MiwiZXhwIjoxNzY3MDg0OTYyfQ.bIAC2tsch85mmcwvaTG4iDKB-CW4xURj26kO8youfHM","refreshToken":"df3a78926d18d197ac4137cbaa152e5423ca607b74ec308176ce1d008b037b0a141db078ef87ebb7"}
