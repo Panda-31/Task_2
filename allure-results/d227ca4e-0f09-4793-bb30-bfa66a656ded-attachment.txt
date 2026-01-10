@@ -1,2 +1,0 @@
-Второй запрос с теми же данными
-Ответ: {"success":false,"message":"User already exists"}

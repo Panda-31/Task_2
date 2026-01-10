@@ -1,3 +1,0 @@
-Запрос: POST https://stellarburgers.education-services.ru/api/auth/login
-Тело: {'email': 'elizabethwyatt@example.org', 'password': '&oC^Q$)X+3'}
-Ответ: {"success":false,"message":"email or password are incorrect"}

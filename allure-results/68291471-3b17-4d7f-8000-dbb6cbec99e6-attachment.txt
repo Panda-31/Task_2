@@ -1,3 +1,0 @@
-Запрос: POST https://stellarburgers.education-services.ru/api/auth/register
-Тело: {'email': 'agarcia@example.net', 'password': '(0IKzhS6!q', 'name': 'Jordan'}
-Ответ: {"success":false,"message":"User already exists"}

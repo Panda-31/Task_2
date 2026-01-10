@@ -1,2 +1,0 @@
-Запрос: GET https://stellarburgers.education-services.ru/api/orders
-Ответ: {"success":false,"message":"You should be authorised"}

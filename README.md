@@ -28,16 +28,17 @@ python -m pytest --html=report.html --self-contained-html
 ```
 ## Структура проекта
 
-tests/
-├── test_create_user.py        # 5 тестов создания пользователя  
-├── test_login_user.py         # 2 теста авторизации  
-├── test_update_user.py        # 2 теста обновления данных  
-├── test_create_order.py       # 4 теста создания заказов  
-└── test_get_user_orders.py    # 2 теста получения заказов  
-requirements.txt               # Зависимости  
-pytest.ini                    # Конфигурация  
-.gitignore                    # Игнорируемые файлы  
-README.md                     # Эта документация  
+tests/  
+├── config.py                 # константы и утилиты  
+├── conftest.py              # ТОЛЬКО фикстуры  
+├── test_create_user.py      # 5 тестов (3 + 2 параметризованных)  
+├── test_login_user.py       # 2 теста  
+├── test_update_user.py      # 2 теста  
+├── test_create_order.py     # 4 теста  
+└── test_get_user_orders.py  # 2 теста  
+requirements.txt             # 4 зависимости  
+pytest.ini                  # Конфигурация  
+.gitignore                  #  Стандартный  
 
 # Отчеты
 

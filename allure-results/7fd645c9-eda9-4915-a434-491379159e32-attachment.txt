@@ -1,0 +1,3 @@
+Запрос: POST https://stellarburgers.education-services.ru/api/auth/register
+Тело: {'email': 'test_1768049242285@test.com', 'password': 'Password_1768049242', 'name': 'Test User 1768049242_a4dd8be6'}
+Ответ: {"success":true,"user":{"email":"test_1768049242285@test.com","name":"Test User 1768049242_a4dd8be6"},"accessToken":"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5NjI0YTViOTg0MjcwMDAxYmUzMDQ2MSIsImlhdCI6MTc2ODA0OTI0MywiZXhwIjoxNzY4MDUwNDQzfQ.OtTNudXN4Uefa1tOeJrgDeYNZgjB7rmddeJcCtpQKnY","refreshToken":"8fd533b26a08a7931dd2e626b7b6f6aef9f3cf4cdbaa3f324dc534775ac1df55df266924179b6521"}

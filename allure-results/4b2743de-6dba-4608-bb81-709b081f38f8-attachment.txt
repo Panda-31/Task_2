@@ -1,3 +1,0 @@
-Запрос: PATCH https://stellarburgers.education-services.ru/api/auth/user
-Тело: {'email': 'test_1767084254@test.com', 'name': 'New Name'}
-Ответ: {"success":false,"message":"You should be authorised"}

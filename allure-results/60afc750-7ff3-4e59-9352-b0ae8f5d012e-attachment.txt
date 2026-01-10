@@ -1,2 +1,0 @@
-Запрос: GET https://stellarburgers.education-services.ru/api/orders
-Ответ: {"success":true,"orders":[],"total":338917,"totalToday":140}

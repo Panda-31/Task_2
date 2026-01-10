@@ -1,3 +1,0 @@
-Запрос: POST https://stellarburgers.education-services.ru/api/auth/login
-Тело: {'email': 'wrong_email@notexist.com', 'password': 'totally_wrong_password_12345'}
-Ответ: {"success":false,"message":"email or password are incorrect"}
