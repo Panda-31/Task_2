@@ -1,0 +1,3 @@
+Запрос с пустыми ингредиентами: POST https://stellarburgers.education-services.ru/api/orders
+Тело: {'ingredients': []}
+Ответ: {"success":false,"message":"Ingredient ids must be provided"}
